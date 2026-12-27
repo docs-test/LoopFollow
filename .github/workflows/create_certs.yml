@@ -4,7 +4,7 @@ on: workflow_dispatch
 
 env:
   FASTLANE_SKIP_UPDATE_CHECK: true
-  MATCH_GIT_BRANCH: test-new-certificate # TEST ONLY: start without any saved certificate
+  MATCH_GIT_BRANCH: test-new-certificate-2 # TEST ONLY: start without any saved certificate
 
 jobs:
   # One computer does everything. fastlane needs a Mac only to build the app.

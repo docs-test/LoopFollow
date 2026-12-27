@@ -13,7 +13,7 @@ env:
   UPSTREAM_BRANCH: dev # TEST ONLY: upstream has no branch with this name
   TARGET_BRANCH: ${{ github.ref_name }} # target branch on fork to be kept in sync
   FASTLANE_SKIP_UPDATE_CHECK: true
-  MATCH_GIT_BRANCH: test-new-certificate # TEST ONLY: start without any saved certificate
+  MATCH_GIT_BRANCH: test-new-certificate-2 # TEST ONLY: start without any saved certificate
 
 jobs:
   # use a single runner for these sequential steps
